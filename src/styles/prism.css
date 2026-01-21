@@ -1,0 +1,47 @@
+pre[class*='language-'] {
+  color: #FFFFFF;
+}
+
+.token.tag,
+.token.class-name,
+.token.selector,
+.token.selector .class,
+.token.selector.class,
+.token.function {
+  color: #E2262F;
+}
+
+.token.attr-name,
+.token.keyword,
+.token.rule,
+.token.pseudo-class,
+.token.important {
+  color: #D3D3D3;
+}
+
+.token.module {
+  color: #E2262F;
+}
+
+.token.attr-value,
+.token.class,
+.token.string,
+.token.property {
+  color: #E2262F;
+}
+
+.token.punctuation,
+.token.attr-equals {
+  color: #3D3D3D;
+}
+
+.token.unit,
+.language-css .token.function {
+  color: #BFDBDD;
+}
+
+.token.comment,
+.token.operator,
+.token.combinator {
+  color: #3D3D3D;
+}

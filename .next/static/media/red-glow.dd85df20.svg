@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="2000" viewBox="0 0 2000 2000">
+  <defs>
+    <radialGradient id="glow-core" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#ff3333" stop-opacity="0.95" />
+      <stop offset="36%" stop-color="#d61010" stop-opacity="0.8" />
+      <stop offset="68%" stop-color="#7a0000" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#220000" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow-ring-1" cx="51%" cy="48%" r="60%">
+      <stop offset="0%" stop-color="#ff4d4d" stop-opacity="0.34" />
+      <stop offset="52%" stop-color="#a80000" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#320000" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow-ring-2" cx="49%" cy="52%" r="72%">
+      <stop offset="0%" stop-color="#ff6666" stop-opacity="0.2" />
+      <stop offset="55%" stop-color="#820000" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#1c0000" stop-opacity="0" />
+    </radialGradient>
+    <filter id="soften" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="120" />
+    </filter>
+  </defs>
+  <g filter="url(#soften)">
+    <circle cx="1000" cy="1000" r="900" fill="url(#glow-core)" />
+    <circle cx="1000" cy="960" r="740" fill="url(#glow-ring-1)" />
+    <circle cx="1020" cy="1030" r="1080" fill="url(#glow-ring-2)" />
+  </g>
+</svg>

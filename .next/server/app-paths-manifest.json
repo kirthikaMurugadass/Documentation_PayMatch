@@ -1,0 +1,6 @@
+{
+  "/docs/installation/page": "app/docs/installation/page.js",
+  "/docs/how-to-contribute/page": "app/docs/how-to-contribute/page.js",
+  "/page": "app/page.js",
+  "/docs/architecture-guide/page": "app/docs/architecture-guide/page.js"
+}
