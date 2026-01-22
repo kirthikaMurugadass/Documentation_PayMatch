@@ -53,7 +53,7 @@
 
   h1,
   h2 {
-    font-weight: 800;
+    font-weight: 500;
   }
 
   h3,
@@ -70,6 +70,28 @@
   label,
   small {
     font-weight: 500;
+  }
+
+  /* Dark mode: lighter font weights and soft text colors */
+  .dark h1,
+  .dark h2 {
+    font-weight: 500;
+  }
+
+  .dark h3,
+  .dark h4,
+  .dark h5,
+  .dark h6 {
+    font-weight: 400;
+  }
+
+  .dark button,
+  .dark input,
+  .dark select,
+  .dark textarea,
+  .dark label,
+  .dark small {
+    font-weight: 400;
   }
 
   [inert] ::-webkit-scrollbar {

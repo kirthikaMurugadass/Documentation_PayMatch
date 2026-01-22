@@ -71,7 +71,7 @@ export function MobileNavigation() {
         className="relative rounded-lg"
         aria-label="Open navigation"
       >
-        <MenuIcon className="h-6 w-6 stroke-[#3D3D3D]" />
+        <MenuIcon className="h-6 w-6 stroke-[#3D3D3D] dark:stroke-[#A3A3A3]" />
       </button>
       <Suspense fallback={null}>
         <CloseOnNavigation close={close} />
@@ -82,14 +82,14 @@ export function MobileNavigation() {
         className="fixed inset-0 z-50 flex items-start overflow-y-auto bg-[#000000]/50 pr-10 backdrop-blur-sm lg:hidden"
         aria-label="Navigation"
       >
-        <DialogPanel className="min-h-full w-full max-w-xs bg-[#FFFFFF] px-4 pt-5 pb-12 sm:px-6 dark:bg-[#000000]">
+        <DialogPanel className="min-h-full w-full max-w-xs bg-[#FFFFFF] px-4 pt-5 pb-12 sm:px-6 dark:bg-[#161616]">
           <div className="flex items-center">
             <button
               type="button"
               onClick={() => close()}
               aria-label="Close navigation"
             >
-              <CloseIcon className="h-6 w-6 stroke-[#3D3D3D]" />
+              <CloseIcon className="h-6 w-6 stroke-[#3D3D3D] dark:stroke-[#A3A3A3]" />
             </button>
             <Link href="/" className="ml-6" aria-label="Home page">
               <Logomark className="h-9 w-9" />

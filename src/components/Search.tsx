@@ -180,7 +180,7 @@ function SearchResult({
       <div
         id={`${id}-title`}
         aria-hidden="true"
-        className="text-sm text-[#000000] group-aria-selected:text-[#E2262F] dark:text-[#FFFFFF] dark:group-aria-selected:text-[#E2262F]"
+        className="text-sm text-[#000000] group-aria-selected:text-[#E2262F] dark:text-[#E5E5E5] dark:group-aria-selected:text-[#E2262F]"
       >
         <HighlightQuery text={result.title} query={query} />
       </div>
@@ -188,7 +188,7 @@ function SearchResult({
         <div
           id={`${id}-hierarchy`}
           aria-hidden="true"
-          className="mt-0.5 truncate text-xs whitespace-nowrap text-[#3D3D3D] dark:text-[#3D3D3D]"
+          className="mt-0.5 truncate text-xs whitespace-nowrap text-[#3D3D3D] dark:text-[#A3A3A3]"
         >
           {hierarchy.map((item, itemIndex, items) => (
             <Fragment key={itemIndex}>
@@ -197,7 +197,7 @@ function SearchResult({
                 className={
                   itemIndex === items.length - 1
                     ? 'sr-only'
-                    : 'mx-2 text-[#D3D3D3] dark:text-[#3D3D3D]'
+                    : 'mx-2 text-[#D3D3D3] dark:text-[#404040]'
                 }
               >
                 /
@@ -221,9 +221,9 @@ function SearchResults({
 }) {
   if (collection.items.length === 0) {
     return (
-      <p className="px-4 py-8 text-center text-sm text-[#000000] dark:text-[#3D3D3D]">
+      <p className="px-4 py-8 text-center text-sm text-[#000000] dark:text-[#A3A3A3]">
         No results for &ldquo;
-        <span className="wrap-break-word text-[#000000] dark:text-[#FFFFFF]">
+        <span className="wrap-break-word text-[#000000] dark:text-[#E5E5E5]">
           {query}
         </span>
         &rdquo;
@@ -258,12 +258,12 @@ const SearchInput = forwardRef<
 
   return (
     <div className="group relative flex h-12">
-      <SearchIcon className="pointer-events-none absolute top-0 left-4 h-full w-5 fill-[#3D3D3D] dark:fill-[#3D3D3D]" />
+      <SearchIcon className="pointer-events-none absolute top-0 left-4 h-full w-5 fill-[#3D3D3D] dark:fill-[#A3A3A3]" />
       <input
         ref={inputRef}
         data-autofocus
         className={clsx(
-          'flex-auto appearance-none bg-transparent pl-12 text-[#000000] outline-hidden placeholder:text-[#3D3D3D] focus:w-full focus:flex-none sm:text-sm dark:text-[#FFFFFF] [&::-webkit-search-cancel-button]:hidden [&::-webkit-search-decoration]:hidden [&::-webkit-search-results-button]:hidden [&::-webkit-search-results-decoration]:hidden',
+          'flex-auto appearance-none bg-transparent pl-12 text-[#000000] outline-hidden placeholder:text-[#3D3D3D] focus:w-full focus:flex-none sm:text-sm dark:text-[#E5E5E5] dark:placeholder:text-[#A3A3A3] [&::-webkit-search-cancel-button]:hidden [&::-webkit-search-decoration]:hidden [&::-webkit-search-results-button]:hidden [&::-webkit-search-results-decoration]:hidden',
           autocompleteState.status === 'stalled' ? 'pr-11' : 'pr-4',
         )}
         {...inputProps}
@@ -287,7 +287,7 @@ const SearchInput = forwardRef<
       />
       {autocompleteState.status === 'stalled' && (
         <div className="absolute inset-y-0 right-3 flex items-center">
-          <LoadingIcon className="h-6 w-6 animate-spin stroke-[#D3D3D3] text-[#3D3D3D] dark:stroke-[#3D3D3D] dark:text-[#3D3D3D]" />
+          <LoadingIcon className="h-6 w-6 animate-spin stroke-[#D3D3D3] text-[#3D3D3D] dark:stroke-[#404040] dark:text-[#A3A3A3]" />
         </div>
       )}
     </div>
@@ -370,7 +370,7 @@ function SearchDialog({
         <div className="fixed inset-0 bg-[#000000]/50 backdrop-blur-sm" />
 
         <div className="fixed inset-0 overflow-y-auto px-4 py-4 sm:px-6 sm:py-20 md:py-32 lg:px-8 lg:py-[15vh]">
-          <DialogPanel className="mx-auto transform-gpu overflow-hidden rounded-xl bg-[#FFFFFF] shadow-xl sm:max-w-xl dark:bg-[#000000] dark:ring-1 dark:ring-[#D3D3D3]">
+          <DialogPanel className="mx-auto transform-gpu overflow-hidden rounded-xl bg-[#FFFFFF] shadow-xl sm:max-w-xl dark:bg-[#161616] dark:ring-1 dark:ring-[#404040]/50">
             <div {...autocomplete.getRootProps({})}>
               <form
                 ref={formRef}
@@ -386,7 +386,7 @@ function SearchDialog({
                 />
                 <div
                   ref={panelRef}
-                  className="border-t border-[#D3D3D3] bg-[#FFFFFF] px-2 py-3 empty:hidden dark:border-[#D3D3D3]/10 dark:bg-[#000000]"
+                  className="border-t border-[#D3D3D3] bg-[#FFFFFF] px-2 py-3 empty:hidden dark:border-[#404040]/50 dark:bg-[#161616]"
                   {...autocomplete.getPanelProps({})}
                 >
                   {autocompleteState.isOpen && (
@@ -444,15 +444,15 @@ export function Search() {
     <>
       <button
         type="button"
-        className="group rounded-lg flex h-6 w-6 items-center justify-center sm:justify-start md:h-auto md:w-80 md:flex-none md:py-2.5 md:pr-3.5 md:pl-4 md:text-sm md:ring-1 md:ring-[#D3D3D3] md:hover:ring-[#D3D3D3] lg:w-96 dark:md:bg-[#000000]/75 dark:md:ring-[#FFFFFF]/5 dark:md:ring-inset dark:md:hover:bg-[#3D3D3D]/40 dark:md:hover:ring-[#D3D3D3]"
+        className="group rounded-lg flex h-6 w-6 items-center justify-center sm:justify-start md:h-auto md:w-80 md:flex-none md:py-2.5 md:pr-3.5 md:pl-4 md:text-sm md:ring-1 md:ring-[#D3D3D3] md:hover:ring-[#D3D3D3] lg:w-96 dark:md:bg-[#1F1F1F] dark:md:ring-[#404040]/50 dark:md:ring-inset dark:md:hover:bg-[#2A2A2A] dark:md:hover:ring-[#404040]"
         {...buttonProps}
       >
-        <SearchIcon className="h-5 w-5 flex-none fill-[#3D3D3D] group-hover:fill-[#000000] md:group-hover:fill-[#3D3D3D] dark:fill-[#3D3D3D]" />
-        <span className="sr-only md:not-sr-only md:ml-2 md:text-[#3D3D3D] md:dark:text-[#3D3D3D]">
+        <SearchIcon className="h-5 w-5 flex-none fill-[#3D3D3D] group-hover:fill-[#000000] md:group-hover:fill-[#3D3D3D] dark:fill-[#A3A3A3]" />
+        <span className="sr-only md:not-sr-only md:ml-2 md:text-[#3D3D3D] md:dark:text-[#A3A3A3]">
           Search docs
         </span>
         {modifierKey && (
-          <kbd className="ml-auto hidden font-medium text-[#3D3D3D] md:block dark:text-[#3D3D3D]">
+          <kbd className="ml-auto hidden font-medium text-[#3D3D3D] md:block dark:text-[#A3A3A3]">
             <kbd className="font-sans">{modifierKey}</kbd>
             <kbd className="font-sans">K</kbd>
           </kbd>

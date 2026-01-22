@@ -26,14 +26,14 @@ function PageLink({
 }) {
   return (
     <div {...props}>
-      <dt className="font-display text-sm font-medium text-[#000000] dark:text-[#FFFFFF]">
+      <dt className="font-display text-sm font-medium text-[#000000] dark:text-[#E5E5E5] dark:font-normal">
         {dir === 'next' ? 'Next' : 'Previous'}
       </dt>
       <dd className="mt-1">
         <Link
           href={href}
           className={clsx(
-            'flex items-center gap-x-1 text-base font-semibold text-[#3D3D3D] hover:text-[#000000] dark:text-[#3D3D3D] dark:hover:text-[#FFFFFF]',
+            'flex items-center gap-x-1 text-base font-semibold text-[#3D3D3D] hover:text-[#000000] dark:font-normal dark:text-[#A3A3A3] dark:hover:text-[#E5E5E5]',
             dir === 'previous' && 'flex-row-reverse',
           )}
         >
@@ -62,7 +62,7 @@ export function PrevNextLinks() {
   }
 
   return (
-    <dl className="mt-12 flex border-t border-[#D3D3D3] pt-6 dark:border-[#D3D3D3]">
+    <dl className="mt-12 flex border-t border-[#D3D3D3] pt-6 dark:border-[#404040]">
       {previousPage && <PageLink dir="previous" {...previousPage} />}
       {nextPage && <PageLink className="ml-auto text-right" {...nextPage} />}
     </dl>

@@ -68,7 +68,7 @@ export function TableOfContents({
           <>
             <h2
               id="on-this-page-title"
-              className="font-display text-sm font-medium text-[#000000] dark:text-[#FFFFFF]"
+              className="font-display text-sm font-medium text-[#000000] dark:text-[#E5E5E5] dark:font-normal"
             >
               On this page
             </h2>
@@ -81,7 +81,7 @@ export function TableOfContents({
                       className={clsx(
                         isActive(section)
                           ? 'text-[#E2262F]'
-                          : 'font-normal text-[#3D3D3D] hover:text-[#000000] dark:text-[#3D3D3D] dark:hover:text-[#FFFFFF]',
+                          : 'font-normal text-[#3D3D3D] hover:text-[#000000] dark:text-[#A3A3A3] dark:hover:text-[#E5E5E5]',
                       )}
                     >
                       {section.title}
@@ -90,7 +90,7 @@ export function TableOfContents({
                   {section.children.length > 0 && (
                     <ol
                       role="list"
-                      className="mt-2 space-y-3 pl-5 text-[#3D3D3D] dark:text-[#3D3D3D]"
+                      className="mt-2 space-y-3 pl-5 text-[#3D3D3D] dark:text-[#A3A3A3]"
                     >
                       {section.children.map((subSection) => (
                         <li key={subSection.id}>
@@ -99,7 +99,7 @@ export function TableOfContents({
                             className={
                               isActive(subSection)
                                 ? 'text-[#E2262F]'
-                                : 'hover:text-[#000000] dark:hover:text-[#FFFFFF]'
+                                : 'hover:text-[#000000] dark:hover:text-[#E5E5E5]'
                             }
                           >
                             {subSection.title}

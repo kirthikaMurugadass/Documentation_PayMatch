@@ -85,7 +85,7 @@ export function ThemeSelector(
           )}
         />
       </ListboxButton>
-      <ListboxOptions className="absolute top-full left-1/2 mt-3 w-36 -translate-x-1/2 space-y-1 rounded-xl bg-[#FFFFFF] p-3 text-sm font-medium shadow-md ring-1 shadow-black/5 ring-black/5 dark:bg-[#000000] dark:ring-[#FFFFFF]/5">
+      <ListboxOptions className="absolute top-full left-1/2 mt-3 w-36 -translate-x-1/2 space-y-1 rounded-xl bg-[#FFFFFF] p-3 text-sm font-medium shadow-md ring-1 shadow-black/5 ring-black/5 dark:bg-[#161616] dark:ring-[#404040]/50">
         {themes.map((theme) => (
           <ListboxOption
             key={theme.value}
@@ -95,16 +95,16 @@ export function ThemeSelector(
                 'flex cursor-pointer items-center rounded-[0.625rem] p-1 select-none',
                 {
                   'text-[#E2262F]': selected,
-                  'text-[#000000] dark:text-[#FFFFFF]': focus && !selected,
-                  'text-[#3D3D3D] dark:text-[#3D3D3D]': !focus && !selected,
-                  'bg-[#BFDBDD] dark:bg-[#000000]/40': focus,
+                  'text-[#000000] dark:text-[#E5E5E5]': focus && !selected,
+                  'text-[#3D3D3D] dark:text-[#A3A3A3]': !focus && !selected,
+                  'bg-[#BFDBDD] dark:bg-[#1F1F1F]': focus,
                 },
               )
             }
           >
             {({ selected }) => (
               <>
-                <div className="rounded-md bg-[#FFFFFF] p-1 shadow-sm ring-1 ring-[#000000]/5 dark:bg-[#3D3D3D] dark:ring-[#FFFFFF]/5 dark:ring-inset">
+                <div className="rounded-md bg-[#FFFFFF] p-1 shadow-sm ring-1 ring-[#000000]/5 dark:bg-[#404040] dark:ring-[#404040]/50 dark:ring-inset">
                   <theme.icon
                     className={clsx(
                       'h-4 w-4',

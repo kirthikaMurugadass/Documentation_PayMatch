@@ -2,7 +2,7 @@ import Image from 'next/image'
 
 import black from '@/images/black.png'
 import { Button } from '@/components/Button'
-import heroImage from '@/images/image.png'
+import heroImage from '@/images/image2.png'
 import heroBg from '@/images/hero-bg.png'
 import redGlowImage from '@/images/red-glow.svg'
 import redBlack from '@/images/red-black.png'

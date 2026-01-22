@@ -5,15 +5,15 @@ import { Icon } from '@/components/Icon'
 const styles = {
   note: {
     container:
-      'bg-[#BFDBDD] dark:bg-[#000000]/60 dark:ring-1 dark:ring-[#D3D3D3]/10',
-    title: 'text-[#000000] dark:text-[#E2262F]',
-    body: 'text-[#000000] [--tw-prose-background:#BFDBDD] prose-a:text-[#E2262F] prose-code:text-[#000000] dark:text-[#FFFFFF] dark:prose-code:text-[#FFFFFF]',
+      'bg-[#BFDBDD] dark:bg-[#1F1F1F] dark:ring-1 dark:ring-[#404040]/50',
+    title: 'text-[#000000] dark:text-[#E2262F] dark:font-normal',
+    body: 'text-[#000000] [--tw-prose-background:#BFDBDD] prose-a:text-[#E2262F] prose-code:text-[#000000] dark:text-[#E5E5E5] dark:prose-code:text-[#E5E5E5]',
   },
   warning: {
     container:
-      'bg-[#BFDBDD] dark:bg-[#000000]/60 dark:ring-1 dark:ring-[#D3D3D3]/10',
-    title: 'text-[#000000] dark:text-[#E2262F]',
-    body: 'text-[#000000] [--tw-prose-underline:#E2262F] [--tw-prose-background:#BFDBDD] prose-a:text-[#E2262F] prose-code:text-[#000000] dark:text-[#FFFFFF] dark:[--tw-prose-underline:#E2262F] dark:prose-code:text-[#FFFFFF]',
+      'bg-[#BFDBDD] dark:bg-[#1F1F1F] dark:ring-1 dark:ring-[#404040]/50',
+    title: 'text-[#000000] dark:text-[#E2262F] dark:font-normal',
+    body: 'text-[#000000] [--tw-prose-underline:#E2262F] [--tw-prose-background:#BFDBDD] prose-a:text-[#E2262F] prose-code:text-[#000000] dark:text-[#E5E5E5] dark:[--tw-prose-underline:#E2262F] dark:prose-code:text-[#E5E5E5]',
   },
 }
 

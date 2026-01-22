@@ -22,7 +22,7 @@ export function DocsHeader({ title }: { title?: string }) {
         </p>
       )}
       {title && (
-        <h1 className="font-display text-3xl tracking-tight text-[#000000] dark:text-[#FFFFFF]">
+        <h1 className="font-display text-3xl tracking-tight text-[#000000] dark:text-[#E5E5E5] dark:font-medium">
           {title}
         </h1>
       )}

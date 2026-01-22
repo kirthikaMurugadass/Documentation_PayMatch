@@ -17,7 +17,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: {
     template: '%s - Docs',
-    default: 'PayMatch-Docs',
+    default: 'PayMatch-Documentation',
   },
   
 }
@@ -33,7 +33,7 @@ export default function RootLayout({
       className={clsx('h-full antialiased', inter.variable)}
       suppressHydrationWarning
     >
-      <body className="flex min-h-full bg-[#FFFFFF] dark:bg-[#000000]">
+      <body className="flex min-h-full bg-[#FFFFFF] dark:bg-[#161616]">
         <Providers>
           <Layout>{children}</Layout>
         </Providers>
