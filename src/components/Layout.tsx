@@ -12,6 +12,7 @@ import { MobileNavigation } from '@/components/MobileNavigation'
 import { Navigation } from '@/components/Navigation'
 import { Search } from '@/components/Search'
 import { ThemeSelector } from '@/components/ThemeSelector'
+import { LanguageSwitcher } from '@/components/LanguageSwitcher'
 
 
 
@@ -51,6 +52,7 @@ function Header() {
         <Search />
       </div>
       <div className="relative flex basis-0 justify-end gap-6 sm:gap-8 md:grow">
+        <LanguageSwitcher className="relative z-10" />
         <ThemeSelector className="relative z-10" />
         <Link 
           href="https://staging.paymatch.app/en" 

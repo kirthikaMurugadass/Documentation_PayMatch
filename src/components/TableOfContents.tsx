@@ -2,28 +2,70 @@
 
 import { useCallback, useEffect, useState } from 'react'
 import Link from 'next/link'
+import { usePathname } from 'next/navigation'
 import clsx from 'clsx'
 
 import { type Section, type Subsection } from '@/lib/sections'
+import { useLanguage } from '@/contexts/LanguageContext'
+import { loadTranslation } from '@/lib/translation-loader'
 
 export function TableOfContents({
   tableOfContents,
 }: {
   tableOfContents: Array<Section>
 }) {
-  let [currentSection, setCurrentSection] = useState(tableOfContents[0]?.id)
+  const [currentSection, setCurrentSection] = useState(tableOfContents[0]?.id)
+  const pathname = usePathname()
+  const { language } = useLanguage()
+  const [headingMap, setHeadingMap] = useState<Record<string, string> | null>(null)
+  const [onThisPageLabel, setOnThisPageLabel] = useState('On this page')
 
-  let getHeadings = useCallback((tableOfContents: Array<Section>) => {
+  useEffect(() => {
+    let cancelled = false
+
+    async function loadHeadings() {
+      if (language === 'en') {
+        setHeadingMap(null)
+        setOnThisPageLabel('On this page')
+        return
+      }
+
+      try {
+        const translation = await loadTranslation(pathname, language)
+        if (!cancelled && translation) {
+          setHeadingMap(translation.headings || null)
+          setOnThisPageLabel(translation.onThisPage || 'On this page')
+        }
+      } catch {
+        if (!cancelled) {
+          setHeadingMap(null)
+          setOnThisPageLabel('On this page')
+        }
+      }
+    }
+
+    loadHeadings()
+    return () => {
+      cancelled = true
+    }
+  }, [pathname, language])
+
+  function translateHeading(englishTitle: string): string {
+    if (!headingMap) return englishTitle
+    return headingMap[englishTitle] || englishTitle
+  }
+
+  const getHeadings = useCallback((tableOfContents: Array<Section>) => {
     return tableOfContents
       .flatMap((node) => [node.id, ...node.children.map((child) => child.id)])
       .map((id) => {
-        let el = document.getElementById(id)
+        const el = document.getElementById(id)
         if (!el) return null
 
-        let style = window.getComputedStyle(el)
-        let scrollMt = parseFloat(style.scrollMarginTop)
+        const style = window.getComputedStyle(el)
+        const scrollMt = parseFloat(style.scrollMarginTop)
 
-        let top = window.scrollY + el.getBoundingClientRect().top - scrollMt
+        const top = window.scrollY + el.getBoundingClientRect().top - scrollMt
         return { id, top }
       })
       .filter((x): x is { id: string; top: number } => x !== null)
@@ -31,11 +73,12 @@ export function TableOfContents({
 
   useEffect(() => {
     if (tableOfContents.length === 0) return
-    let headings = getHeadings(tableOfContents)
+    const headings = getHeadings(tableOfContents)
+    if (headings.length === 0) return
     function onScroll() {
-      let top = window.scrollY
+      const top = window.scrollY
       let current = headings[0].id
-      for (let heading of headings) {
+      for (const heading of headings) {
         if (top >= heading.top - 10) {
           current = heading.id
         } else {
@@ -70,7 +113,7 @@ export function TableOfContents({
               id="on-this-page-title"
               className="font-display text-sm font-medium text-[#000000] dark:text-[#E5E5E5] dark:font-normal"
             >
-              On this page
+              {onThisPageLabel}
             </h2>
             <ol role="list" className="mt-4 space-y-3 text-sm">
               {tableOfContents.map((section) => (
@@ -84,7 +127,7 @@ export function TableOfContents({
                           : 'font-normal text-[#3D3D3D] hover:text-[#000000] dark:text-[#A3A3A3] dark:hover:text-[#E5E5E5]',
                       )}
                     >
-                      {section.title}
+                      {translateHeading(section.title)}
                     </Link>
                   </h3>
                   {section.children.length > 0 && (
@@ -102,7 +145,7 @@ export function TableOfContents({
                                 : 'hover:text-[#000000] dark:hover:text-[#E5E5E5]'
                             }
                           >
-                            {subSection.title}
+                            {translateHeading(subSection.title)}
                           </Link>
                         </li>
                       ))}

@@ -1,0 +1,220 @@
+{
+  "title": "Where is PayMatch?",
+  "sectionLabel": "Overview",
+  "navigation": {
+    "Overview": "Overview",
+    "Getting Started": "Getting Started",
+    "What is PayMatch?": "What is PayMatch?",
+    "Pricing": "Pricing"
+  },
+  "headings": {
+    "Overview": "Overview",
+    "Core capabilities": "Core capabilities",
+    "Invoice management": "Invoice management",
+    "Bank reconciliation": "Bank reconciliation",
+    "Expense tracking": "Expense tracking",
+    "Time tracking": "Time tracking",
+    "Team collaboration": "Team collaboration",
+    "Who is PayMatch for?": "Who is PayMatch for?",
+    "Freelancers and solo entrepreneurs": "Freelancers and solo entrepreneurs",
+    "Small businesses": "Small businesses",
+    "Growing companies": "Growing companies",
+    "Key benefits": "Key benefits",
+    "Save time": "Save time",
+    "Stay compliant": "Stay compliant",
+    "Get paid faster": "Get paid faster",
+    "Make better decisions": "Make better decisions",
+    "Swiss market focus": "Swiss market focus",
+    "Getting started": "Getting started",
+    "Next steps": "Next steps"
+  },
+  "onThisPage": "On this page",
+  "quickLinks": [],
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "PayMatch is a comprehensive invoicing and financial management platform designed specifically for Swiss businesses. It combines invoice creation, expense tracking, time management, and bank reconciliation in one easy-to-use platform."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Overview"
+    },
+    {
+      "type": "paragraph",
+      "text": "PayMatch helps businesses of all sizes manage their finances more efficiently. From freelancers to growing companies, PayMatch provides the tools you need to create professional invoices, track expenses, manage projects, and reconcile bank payments — all while complying with Swiss financial standards."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Core capabilities"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Invoice management"
+    },
+    {
+      "type": "paragraph",
+      "text": "Create professional, QR-bill compliant invoices that meet Swiss standards. PayMatch automatically generates the QR code and all required payment information, ensuring your invoices are always compliant and easy for clients to pay."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Bank reconciliation"
+    },
+    {
+      "type": "paragraph",
+      "text": "Automatically reconcile bank payments with your invoices by uploading CAMT files from your bank. PayMatch matches incoming payments to outstanding invoices, saving you hours of manual work."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Expense tracking"
+    },
+    {
+      "type": "paragraph",
+      "text": "Track business expenses, upload receipts, and categorize spending. Generate detailed expense reports for accounting and tax purposes."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Time tracking"
+    },
+    {
+      "type": "paragraph",
+      "text": "Monitor time spent on projects and automatically convert logged hours into billable invoices. Perfect for service-based businesses and consultants."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Team collaboration"
+    },
+    {
+      "type": "paragraph",
+      "text": "Work together with your team, manage client relationships, and share access to projects and invoices as needed."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Who is PayMatch for?"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Freelancers and solo entrepreneurs"
+    },
+    {
+      "type": "paragraph",
+      "text": "Manage your invoicing and expenses without the complexity of traditional accounting software. Create invoices quickly, track your time, and stay on top of your finances."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Small businesses"
+    },
+    {
+      "type": "paragraph",
+      "text": "Streamline your financial workflows with automated reconciliation, expense management, and professional invoicing. Focus on growing your business instead of managing paperwork."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Growing companies"
+    },
+    {
+      "type": "paragraph",
+      "text": "Scale your financial operations with team collaboration features, advanced reporting, and custom branding. PayMatch grows with your business."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Key benefits"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Save time"
+    },
+    {
+      "type": "paragraph",
+      "text": "Automate repetitive tasks like invoice creation, bank reconciliation, and expense categorization. Spend less time on paperwork and more time on your business."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Stay compliant"
+    },
+    {
+      "type": "paragraph",
+      "text": "All invoices are automatically QR-bill compliant, meeting Swiss standards without any additional work on your part."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Get paid faster"
+    },
+    {
+      "type": "paragraph",
+      "text": "Professional invoices with clear payment information help you get paid faster. Automated reminders keep clients informed about outstanding invoices."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Make better decisions"
+    },
+    {
+      "type": "paragraph",
+      "text": "Access detailed reports and analytics to understand your business finances. Track revenue, expenses, and profitability at a glance."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Swiss market focus"
+    },
+    {
+      "type": "paragraph",
+      "text": "PayMatch is built specifically for the Swiss market, with features designed to meet local requirements:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**QR-Bill compliance**: Automatic generation of Swiss QR-bill compliant invoices",
+        "**CAMT file support**: Direct support for Swiss bank CAMT file formats",
+        "**CHF currency**: Native support for Swiss Francs and local payment methods",
+        "**Swiss tax categories**: Pre-configured tax categories for Swiss businesses"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Getting started"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ready to get started? Follow these steps:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[Create your account](/docs/getting-started/creating-account) — Sign up for free",
+        "[Set up your profile](/docs/getting-started/setting-up-profile) — Add your business information",
+        "[Create your first invoice](/docs/guides/creating-first-invoice) — Generate a QR-bill compliant invoice"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Next steps"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Learn about [Pricing plans](/docs/overview/pricing)",
+        "Explore [Features](/docs/features/qr-bill-invoices)",
+        "Read the [Quick Start guide](/docs/quick-start)"
+      ]
+    }
+  ]
+}
+

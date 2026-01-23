@@ -1,0 +1,255 @@
+{
+  "title": "Pricing",
+  "sectionLabel": "Overview",
+  "navigation": {
+    "Overview": "Overview",
+    "Getting Started": "Getting Started",
+    "What is PayMatch?": "What is PayMatch?",
+    "Pricing": "Pricing"
+  },
+  "headings": {
+    "Plans overview": "Plans overview",
+    "Free Plan": "Free Plan",
+    "Pro Plan": "Pro Plan",
+    "Enterprise Plan": "Enterprise Plan",
+    "Compare plans": "Compare plans",
+    "Frequently asked questions": "Frequently asked questions",
+    "Can I change plans later?": "Can I change plans later?",
+    "What payment methods do you accept?": "What payment methods do you accept?",
+    "Is there a contract or commitment?": "Is there a contract or commitment?",
+    "Do you offer discounts for annual payments?": "Do you offer discounts for annual payments?",
+    "What happens if I exceed my plan limits?": "What happens if I exceed my plan limits?",
+    "Getting started": "Getting started",
+    "Need help choosing?": "Need help choosing?",
+    "Next steps": "Next steps"
+  },
+  "onThisPage": "On this page",
+  "quickLinks": [],
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "PayMatch offers flexible pricing plans to suit businesses of all sizes, from freelancers to enterprises."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Plans overview"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Free Plan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Perfect for getting started and small businesses just beginning their invoicing journey."
+    },
+    {
+      "type": "paragraph",
+      "text": "**Included features:**"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Up to 5 invoices per month",
+        "QR-bill compliant invoices",
+        "Basic expense tracking",
+        "Time tracking",
+        "Client management",
+        "Email support"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "**Price:** Free forever"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Pro Plan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ideal for growing businesses that need advanced features and higher limits."
+    },
+    {
+      "type": "paragraph",
+      "text": "**Included features:**"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Unlimited invoices",
+        "QR-bill compliant invoices",
+        "Automated bank reconciliation (CAMT files)",
+        "Voice invoice creation",
+        "Advanced expense management",
+        "Time tracking & projects",
+        "Team collaboration (up to 3 team members)",
+        "Reports & analytics",
+        "Custom branding",
+        "Recurring invoices",
+        "Credit notes",
+        "Priority email support"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "**Price:** Starting at CHF 6/month"
+    },
+    {
+      "type": "paragraph",
+      "text": "Additional team members can be added for CHF 2/month per user."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Enterprise Plan"
+    },
+    {
+      "type": "paragraph",
+      "text": "For larger organizations that need custom solutions and dedicated support."
+    },
+    {
+      "type": "paragraph",
+      "text": "**Included features:**"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Everything in Pro Plan",
+        "Unlimited team members",
+        "Advanced reporting & analytics",
+        "API access",
+        "Custom integrations",
+        "Dedicated account manager",
+        "Phone support",
+        "Custom training",
+        "SLA guarantees"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "**Price:** Custom pricing based on your needs"
+    },
+    {
+      "type": "paragraph",
+      "text": "Contact us for a personalized quote."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Compare plans"
+    },
+    {
+      "type": "table",
+      "table": {
+        "headers": ["Feature", "Free", "Pro", "Enterprise"],
+        "rows": [
+          ["Invoices per month", "5", "Unlimited", "Unlimited"],
+          ["QR-bill invoices", "✓", "✓", "✓"],
+          ["Bank reconciliation", "-", "✓", "✓"],
+          ["Voice invoices", "-", "✓", "✓"],
+          ["Expense management", "Basic", "Advanced", "Advanced"],
+          ["Time tracking", "✓", "✓", "✓"],
+          ["Team members", "1", "Up to 3", "Unlimited"],
+          ["Reports & analytics", "-", "✓", "Advanced"],
+          ["Custom branding", "-", "✓", "✓"],
+          ["Recurring invoices", "-", "✓", "✓"],
+          ["API access", "-", "-", "✓"],
+          ["Support", "Email", "Priority email", "Phone + Dedicated"]
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Frequently asked questions"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Can I change plans later?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Yes, you can upgrade or downgrade your plan at any time. Changes take effect immediately, and we'll prorate any charges."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "What payment methods do you accept?"
+    },
+    {
+      "type": "paragraph",
+      "text": "We accept credit cards, debit cards, and bank transfers. All prices are in Swiss Francs (CHF)."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Is there a contract or commitment?"
+    },
+    {
+      "type": "paragraph",
+      "text": "No long-term contracts. You can cancel your subscription at any time. The Free plan is free forever with no commitment."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Do you offer discounts for annual payments?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Yes, annual plans receive a 15% discount compared to monthly billing. Contact us for details."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "What happens if I exceed my plan limits?"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you're on the Free plan and exceed 5 invoices, you'll be prompted to upgrade to Pro. Pro plan users have unlimited invoices."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Getting started"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ready to choose a plan?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[Sign up for free](https://staging.paymatch.app/en) — Start with the Free plan, no credit card required",
+        "Upgrade anytime — Move to Pro when you need more features",
+        "Contact us — Reach out for Enterprise pricing and custom solutions"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Need help choosing?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Not sure which plan is right for you? [Contact our support team](/docs/support/contact) and we'll help you find the perfect fit for your business needs."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Next steps"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[Create your account](/docs/getting-started/creating-account)",
+        "[Explore features](/docs/features/qr-bill-invoices)",
+        "[Read the Quick Start guide](/docs/quick-start)"
+      ]
+    }
+  ]
+}
+

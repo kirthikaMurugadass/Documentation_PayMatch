@@ -2,7 +2,7 @@
 title: Getting started
 ---
 
-Welcome to PayMatch — the smart invoicing and expense management platform designed for Swiss businesses. Get started in minutes and streamline your financial workflows. {% .lead %}
+Welcome to PayMatch — the smart invoicing and expense management platform designed for Swiss businesses. Get started in minutes and streamline your financial workflows. 
 
 {% quick-links %}
 

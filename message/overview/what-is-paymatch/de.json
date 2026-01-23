@@ -1,0 +1,220 @@
+{
+  "title": "Was ist PayMatch?",
+  "sectionLabel": "Übersicht",
+  "navigation": {
+    "Overview": "Übersicht",
+    "Getting Started": "Erste Schritte",
+    "What is PayMatch?": "Was ist PayMatch?",
+    "Pricing": "Preise"
+  },
+  "headings": {
+    "Overview": "Überblick",
+    "Core capabilities": "Zentrale Funktionen",
+    "Invoice management": "Rechnungsverwaltung",
+    "Bank reconciliation": "Bankabstimmung",
+    "Expense tracking": "Ausgabenverfolgung",
+    "Time tracking": "Zeiterfassung",
+    "Team collaboration": "Team-Zusammenarbeit",
+    "Who is PayMatch for?": "Für wen ist PayMatch?",
+    "Freelancers and solo entrepreneurs": "Freelancer und Einzelunternehmer",
+    "Small businesses": "Kleine Unternehmen",
+    "Growing companies": "Wachsende Unternehmen",
+    "Key benefits": "Wesentliche Vorteile",
+    "Save time": "Zeit sparen",
+    "Stay compliant": "Compliance sicherstellen",
+    "Get paid faster": "Schneller bezahlt werden",
+    "Make better decisions": "Bessere Entscheidungen treffen",
+    "Swiss market focus": "Fokus auf den Schweizer Markt",
+    "Getting started": "Erste Schritte",
+    "Next steps": "Nächste Schritte"
+  },
+  "onThisPage": "Auf dieser Seite",
+  "quickLinks": [],
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "PayMatch ist eine umfassende Plattform für Rechnungsstellung und Finanzverwaltung, die speziell für Schweizer Unternehmen entwickelt wurde. Sie vereint Rechnungserstellung, Ausgabenverfolgung, Zeiterfassung und Bankabstimmung in einer einfach zu bedienenden Lösung."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Überblick"
+    },
+    {
+      "type": "paragraph",
+      "text": "PayMatch hilft Unternehmen jeder Grösse, ihre Finanzen effizienter zu verwalten. Von Freelancern bis zu wachsenden Unternehmen bietet PayMatch alle Werkzeuge, die Sie benötigen, um professionelle Rechnungen zu erstellen, Ausgaben zu verfolgen, Projekte zu verwalten und Bankzahlungen abzugleichen – und das alles unter Einhaltung der Schweizer Finanzstandards."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Zentrale Funktionen"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Rechnungsverwaltung"
+    },
+    {
+      "type": "paragraph",
+      "text": "Erstellen Sie professionelle, QR-konforme Rechnungen, die den Schweizer Standards entsprechen. PayMatch generiert automatisch den QR-Code und alle erforderlichen Zahlungsinformationen, sodass Ihre Rechnungen immer konform und für Ihre Kunden leicht zu bezahlen sind."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Bankabstimmung"
+    },
+    {
+      "type": "paragraph",
+      "text": "Stimmen Sie Bankzahlungen automatisch mit Ihren Rechnungen ab, indem Sie CAMT-Dateien Ihrer Bank hochladen. PayMatch ordnet eingehende Zahlungen offenen Rechnungen zu und spart Ihnen so Stunden manueller Arbeit."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Ausgabenverfolgung"
+    },
+    {
+      "type": "paragraph",
+      "text": "Verfolgen Sie Geschäftsausgaben, laden Sie Belege hoch und kategorisieren Sie Kosten. Erstellen Sie detaillierte Ausgabenberichte für Buchhaltung und Steuerzwecke."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Zeiterfassung"
+    },
+    {
+      "type": "paragraph",
+      "text": "Überwachen Sie die auf Projekte verwendete Zeit und wandeln Sie erfasste Stunden automatisch in abrechenbare Leistungen um. Ideal für Dienstleister und Berater."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Team-Zusammenarbeit"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arbeiten Sie mit Ihrem Team zusammen, verwalten Sie Kundenbeziehungen und teilen Sie bei Bedarf den Zugriff auf Projekte und Rechnungen."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Für wen ist PayMatch?"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Freelancer und Einzelunternehmer"
+    },
+    {
+      "type": "paragraph",
+      "text": "Verwalten Sie Ihre Rechnungen und Ausgaben ohne die Komplexität klassischer Buchhaltungssoftware. Erstellen Sie schnell Rechnungen, verfolgen Sie Ihre Zeit und behalten Sie Ihre Finanzen im Blick."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Kleine Unternehmen"
+    },
+    {
+      "type": "paragraph",
+      "text": "Optimieren Sie Ihre Finanzabläufe mit automatisierter Abstimmung, Ausgabenverwaltung und professioneller Rechnungsstellung. Konzentrieren Sie sich auf das Wachstum Ihres Unternehmens statt auf Papierkram."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Wachsende Unternehmen"
+    },
+    {
+      "type": "paragraph",
+      "text": "Skalieren Sie Ihre Finanzprozesse mit Funktionen für Team-Zusammenarbeit, erweiterten Berichten und individuellem Branding. PayMatch wächst mit Ihrem Unternehmen."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Wesentliche Vorteile"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Zeit sparen"
+    },
+    {
+      "type": "paragraph",
+      "text": "Automatisieren Sie wiederkehrende Aufgaben wie Rechnungserstellung, Bankabstimmung und Ausgabenkategorisierung. Verbringen Sie weniger Zeit mit Administration und mehr Zeit mit Ihrem Kerngeschäft."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Compliance sicherstellen"
+    },
+    {
+      "type": "paragraph",
+      "text": "Alle Rechnungen sind automatisch QR-konform und erfüllen die Schweizer Standards – ohne zusätzlichen Aufwand für Sie."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Schneller bezahlt werden"
+    },
+    {
+      "type": "paragraph",
+      "text": "Professionelle Rechnungen mit klaren Zahlungsinformationen helfen Ihnen, schneller bezahlt zu werden. Automatisierte Erinnerungen informieren Kunden über offene Rechnungen."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Bessere Entscheidungen treffen"
+    },
+    {
+      "type": "paragraph",
+      "text": "Greifen Sie auf detaillierte Berichte und Analysen zu, um Ihre Unternehmensfinanzen zu verstehen. Verfolgen Sie Umsatz, Ausgaben und Rentabilität auf einen Blick."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fokus auf den Schweizer Markt"
+    },
+    {
+      "type": "paragraph",
+      "text": "PayMatch ist speziell für den Schweizer Markt entwickelt und bietet Funktionen, die auf lokale Anforderungen zugeschnitten sind:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**QR-Bill-Konformität**: Automatische Erstellung von QR-konformen Rechnungen nach Schweizer Standard",
+        "**CAMT-Dateiunterstützung**: Direkte Unterstützung für Schweizer CAMT-Bankformate",
+        "**Währung CHF**: Native Unterstützung des Schweizer Frankens und lokaler Zahlungsmethoden",
+        "**Schweizer Steuerkategorien**: Vorkonfigurierte Steuerkategorien für Schweizer Unternehmen"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Erste Schritte"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bereit für den Start? Folgen Sie diesen Schritten:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[Konto erstellen](/docs/getting-started/creating-account) – Kostenlos registrieren",
+        "[Profil einrichten](/docs/getting-started/setting-up-profile) – Unternehmensdaten hinzufügen",
+        "[Erste Rechnung erstellen](/docs/guides/creating-first-invoice) – QR-konforme Rechnung generieren"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Nächste Schritte"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Erfahren Sie mehr über [Preispläne](/docs/overview/pricing)",
+        "Entdecken Sie [Funktionen](/docs/features/qr-bill-invoices)",
+        "Lesen Sie die [Schnellstart-Anleitung](/docs/quick-start)"
+      ]
+    }
+  ]
+}
+

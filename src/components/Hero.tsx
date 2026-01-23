@@ -1,3 +1,5 @@
+'use client'
+
 import Image from 'next/image'
 
 import black from '@/images/black.png'
@@ -6,8 +8,11 @@ import heroImage from '@/images/image2.png'
 import heroBg from '@/images/hero-bg.png'
 import redGlowImage from '@/images/red-glow.svg'
 import redBlack from '@/images/red-black.png'
+import { useLanguage } from '@/contexts/LanguageContext'
+import { translateHero } from '@/lib/navigation-translations'
 
 export function Hero() {
+  const { language } = useLanguage()
   return (
     //<div className="relative overflow-hidden bg-black dark:-mt-19 dark:-mb-32 dark:pt-19 dark:pb-32">
     <div className="relative overflow-hidden bg-black">
@@ -48,11 +53,11 @@ export function Hero() {
             /> */}
 
             <p className="inline bg-linear-to-r from-red-400 via-rose-600 to-red-400 bg-clip-text font-display text-5xl tracking-tight text-transparent">
-            Payments handled before they happen.
+            {translateHero('Payments handled before they happen.', language)}
             </p>
 
             <p className="mt-3 text-2xl tracking-tight text-neutral-300">
-            PayMatch pre-orchestrates transaction flows, validations, and settlements so payment logic executes instantly and consistently at runtime.
+            {translateHero('PayMatch pre-orchestrates transaction flows, validations, and settlements so payment logic executes instantly and consistently at runtime.', language)}
             </p>
 
             {/* <div className="mt-8 flex gap-4 md:justify-center lg:justify-start">

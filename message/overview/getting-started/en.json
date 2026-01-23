@@ -1,0 +1,206 @@
+
+{
+  "title": "Getting started",
+  "sectionLabel": "Overview",
+  "onThisPage": "On this page",
+  "headings": {
+    "Why PayMatch?": "Why PayMatch?",
+    "Quick start": "Quick start",
+    "Step 1: Create your account": "Step 1: Create your account",
+    "Step 2: Set up your profile": "Step 2: Set up your profile",
+    "Step 3: Create your first invoice": "Step 3: Create your first invoice",
+    "Key features at a glance": "Key features at a glance",
+    "QR-Bill Invoices": "QR-Bill Invoices",
+    "Bank Reconciliation": "Bank Reconciliation",
+    "Voice Invoices": "Voice Invoices",
+    "Expense Management": "Expense Management",
+    "Time Tracking": "Time Tracking",
+    "Getting help": "Getting help",
+    "Next steps": "Next steps"
+  },
+  "quickLinks": [
+    {
+      "title": "What is PayMatch?",
+      "description": "Learn about PayMatch's features and how it can help your business.",
+      "href": "/docs/overview/what-is-paymatch",
+      "icon": "installation"
+    },
+    {
+      "title": "Quick Start",
+      "description": "Create your first QR-bill compliant invoice in minutes.",
+      "href": "/docs/quick-start",
+      "icon": "presets"
+    },
+    {
+      "title": "Pricing",
+      "description": "Choose the plan that's right for your business.",
+      "href": "/docs/overview/pricing",
+      "icon": "plugins"
+    },
+    {
+      "title": "Features",
+      "description": "Explore all PayMatch features from invoices to expense management.",
+      "href": "/docs/features/qr-bill-invoices",
+      "icon": "theming"
+    }
+  ],
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Welcome to PayMatch — the smart invoicing and expense management platform designed for Swiss businesses. Get started in minutes and streamline your financial workflows."
+    },
+    {
+      "type": "paragraph",
+      "text": "PayMatch is a comprehensive invoicing and financial management platform built specifically for Swiss businesses. Whether you're a freelancer, small business, or growing company, PayMatch helps you create professional invoices, track expenses, manage time, and reconcile bank payments — all in one place."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Why PayMatch?",
+      "id": "why-paymatch"
+    },
+    {
+      "type": "paragraph",
+      "text": "PayMatch simplifies your financial workflows with powerful features designed for the Swiss market:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**QR-Bill Compliant Invoices**: Generate invoices that meet Swiss QR-bill standards automatically",
+        "**Automated Bank Reconciliation**: Import CAMT files from your bank to automatically match payments",
+        "**Voice Invoice Creation**: Create invoices quickly using voice commands",
+        "**Expense Management**: Track and categorize business expenses effortlessly",
+        "**Time Tracking**: Monitor project time and bill clients accurately",
+        "**Team Collaboration**: Work together with your team and manage client relationships"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Quick start",
+      "id": "quick-start"
+    },
+    {
+      "type": "paragraph",
+      "text": "Get up and running with PayMatch in three simple steps."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Step 1: Create your account",
+      "id": "step-1-create-your-account"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sign up for free at [staging.paymatch.app](https://staging.paymatch.app/en). No credit card required to get started."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Step 2: Set up your profile",
+      "id": "step-2-set-up-your-profile"
+    },
+    {
+      "type": "paragraph",
+      "text": "Add your business information, including your company name, address, and bank details. This information will be used to generate your invoices."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Step 3: Create your first invoice",
+      "id": "step-3-create-your-first-invoice"
+    },
+    {
+      "type": "paragraph",
+      "text": "Use the invoice creation wizard to generate your first QR-bill compliant invoice. You can create invoices manually, from templates, or even using voice commands."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Key features at a glance",
+      "id": "key-features-at-a-glance"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "QR-Bill Invoices",
+      "id": "qr-bill-invoices"
+    },
+    {
+      "type": "paragraph",
+      "text": "Create professional invoices that comply with Swiss QR-bill standards. PayMatch automatically generates the QR code and all required payment information."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Bank Reconciliation",
+      "id": "bank-reconciliation"
+    },
+    {
+      "type": "paragraph",
+      "text": "Upload CAMT files from your bank to automatically match incoming payments with your invoices. Save hours of manual reconciliation work."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Voice Invoices",
+      "id": "voice-invoices"
+    },
+    {
+      "type": "paragraph",
+      "text": "Create invoices on the go using voice commands. Perfect for busy professionals who need to invoice quickly."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Expense Management",
+      "id": "expense-management"
+    },
+    {
+      "type": "paragraph",
+      "text": "Track business expenses, upload receipts, and categorize spending. Generate expense reports for tax purposes."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Time Tracking",
+      "id": "time-tracking"
+    },
+    {
+      "type": "paragraph",
+      "text": "Track time spent on projects and automatically convert logged hours into billable invoices."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Getting help",
+      "id": "getting-help"
+    },
+    {
+      "type": "paragraph",
+      "text": "Need assistance? We're here to help:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Browse our [FAQ](/docs/faq) for common questions",
+        "Check out our [guides](/docs/guides/creating-first-invoice) for step-by-step instructions",
+        "[Contact support](/docs/support/contact) if you need personalized help"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Next steps",
+      "id": "next-steps"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Read about [What is PayMatch?](/docs/overview/what-is-paymatch) to learn more about the platform",
+        "Follow the [Quick Start guide](/docs/quick-start) to create your first invoice",
+        "Explore [Pricing plans](/docs/overview/pricing) to find the right plan for your business"
+      ]
+    }
+  ]
+}

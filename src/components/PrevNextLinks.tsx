@@ -5,6 +5,8 @@ import { usePathname } from 'next/navigation'
 import clsx from 'clsx'
 
 import { navigation } from '@/lib/navigation'
+import { useLanguage } from '@/contexts/LanguageContext'
+import { translateNavigation } from '@/lib/navigation-translations'
 
 function ArrowIcon(props: React.ComponentPropsWithoutRef<'svg'>) {
   return (
@@ -24,10 +26,12 @@ function PageLink({
   href: string
   dir?: 'previous' | 'next'
 }) {
+  const { language } = useLanguage()
+  
   return (
     <div {...props}>
       <dt className="font-display text-sm font-medium text-[#000000] dark:text-[#E5E5E5] dark:font-normal">
-        {dir === 'next' ? 'Next' : 'Previous'}
+        {dir === 'next' ? translateNavigation('Next', language) : translateNavigation('Previous', language)}
       </dt>
       <dd className="mt-1">
         <Link
@@ -37,7 +41,7 @@ function PageLink({
             dir === 'previous' && 'flex-row-reverse',
           )}
         >
-          {title}
+          {translateNavigation(title, language)}
           <ArrowIcon
             className={clsx(
               'h-4 w-4 flex-none fill-current',
@@ -51,11 +55,11 @@ function PageLink({
 }
 
 export function PrevNextLinks() {
-  let pathname = usePathname()
-  let allLinks = navigation.flatMap((section) => section.links)
-  let linkIndex = allLinks.findIndex((link) => link.href === pathname)
-  let previousPage = linkIndex > -1 ? allLinks[linkIndex - 1] : null
-  let nextPage = linkIndex > -1 ? allLinks[linkIndex + 1] : null
+  const pathname = usePathname()
+  const allLinks = navigation.flatMap((section) => section.links)
+  const linkIndex = allLinks.findIndex((link) => link.href === pathname)
+  const previousPage = linkIndex > -1 ? allLinks[linkIndex - 1] : null
+  const nextPage = linkIndex > -1 ? allLinks[linkIndex + 1] : null
 
   if (!nextPage && !previousPage) {
     return null

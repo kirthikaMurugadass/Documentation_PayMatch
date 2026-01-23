@@ -23,6 +23,8 @@ import clsx from 'clsx'
 
 import { navigation } from '@/lib/navigation'
 import { type Result } from '@/markdoc/search.mjs'
+import { useLanguage } from '@/contexts/LanguageContext'
+import { translateSearch } from '@/lib/navigation-translations'
 
 type EmptyObject = Record<string, never>
 
@@ -253,8 +255,14 @@ const SearchInput = forwardRef<
     autocompleteState: AutocompleteState<Result> | EmptyObject
     onClose: () => void
   }
->(function SearchInput({ autocomplete, autocompleteState, onClose }, inputRef) {
+>(function SearchInput(
+  { autocomplete, autocompleteState, onClose },
+  inputRef,
+) {
+  const { language } = useLanguage()
   let inputProps = autocomplete.getInputProps({ inputElement: null })
+  const { placeholder: _autocompletePlaceholder, ...restInputProps } = inputProps
+  const placeholder = translateSearch('Find something...', language)
 
   return (
     <div className="group relative flex h-12">
@@ -266,15 +274,14 @@ const SearchInput = forwardRef<
           'flex-auto appearance-none bg-transparent pl-12 text-[#000000] outline-hidden placeholder:text-[#3D3D3D] focus:w-full focus:flex-none sm:text-sm dark:text-[#E5E5E5] dark:placeholder:text-[#A3A3A3] [&::-webkit-search-cancel-button]:hidden [&::-webkit-search-decoration]:hidden [&::-webkit-search-results-button]:hidden [&::-webkit-search-results-decoration]:hidden',
           autocompleteState.status === 'stalled' ? 'pr-11' : 'pr-4',
         )}
-        {...inputProps}
+        {...restInputProps}
+        placeholder={placeholder}
         onKeyDown={(event) => {
           if (
             event.key === 'Escape' &&
             !autocompleteState.isOpen &&
             autocompleteState.query === ''
           ) {
-            // In Safari, closing the dialog with the escape key can sometimes cause the scroll position to jump to the
-            // bottom of the page. This is a workaround for that until we can figure out a proper fix in Headless UI.
             if (document.activeElement instanceof HTMLElement) {
               document.activeElement.blur()
             }
@@ -433,6 +440,7 @@ function useSearchProps() {
 export function Search() {
   let [modifierKey, setModifierKey] = useState<string>()
   let { buttonProps, dialogProps } = useSearchProps()
+  const { language } = useLanguage()
 
   useEffect(() => {
     setModifierKey(
@@ -449,7 +457,7 @@ export function Search() {
       >
         <SearchIcon className="h-5 w-5 flex-none fill-[#3D3D3D] group-hover:fill-[#000000] md:group-hover:fill-[#3D3D3D] dark:fill-[#A3A3A3]" />
         <span className="sr-only md:not-sr-only md:ml-2 md:text-[#3D3D3D] md:dark:text-[#A3A3A3]">
-          Search docs
+          {translateSearch('Search docs', language)}
         </span>
         {modifierKey && (
           <kbd className="ml-auto hidden font-medium text-[#3D3D3D] md:block dark:text-[#A3A3A3]">

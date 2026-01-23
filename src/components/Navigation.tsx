@@ -1,8 +1,14 @@
+'use client'
+
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import clsx from 'clsx'
 
 import { navigation } from '@/lib/navigation'
+import { useLanguage } from '@/contexts/LanguageContext'
+import { translateNavigation } from '@/lib/navigation-translations'
+import { loadTranslation } from '@/lib/translation-loader'
+import { useEffect, useState } from 'react'
 
 export function Navigation({
   className,
@@ -11,7 +17,45 @@ export function Navigation({
   className?: string
   onLinkClick?: React.MouseEventHandler<HTMLAnchorElement>
 }) {
-  let pathname = usePathname()
+  const pathname = usePathname()
+  const { language } = useLanguage()
+  const [overviewNav, setOverviewNav] = useState<Record<string, string> | null>(null)
+
+  useEffect(() => {
+    let cancelled = false
+
+    async function loadNav() {
+      // Only load per-page navigation map for overview pages
+      if (!pathname.startsWith('/docs/overview/')) {
+        setOverviewNav(null)
+        return
+      }
+
+      try {
+        const translation = await loadTranslation(pathname, language)
+        if (!cancelled) {
+          setOverviewNav(translation?.navigation || null)
+        }
+      } catch {
+        if (!cancelled) {
+          setOverviewNav(null)
+        }
+      }
+    }
+
+    loadNav()
+    return () => {
+      cancelled = true
+    }
+  }, [pathname, language])
+
+  function getLabel(text: string, sectionTitle: string): string {
+    // For Overview section, prefer the current page's message file navigation map
+    if (sectionTitle === 'Overview' && overviewNav && overviewNav[text]) {
+      return overviewNav[text]
+    }
+    return translateNavigation(text, language)
+  }
 
   return (
     <nav className={clsx('text-base lg:text-sm', className)}>
@@ -19,7 +63,7 @@ export function Navigation({
         {navigation.map((section) => (
           <li key={section.title}>
             <h2 className="font-display font-medium text-[#000000] dark:text-[#E5E5E5] dark:font-normal">
-              {section.title}
+              {getLabel(section.title, section.title)}
             </h2>
             <ul
               role="list"
@@ -37,7 +81,7 @@ export function Navigation({
                         : 'text-[#3D3D3D] before:hidden before:bg-[#D3D3D3] hover:text-[#000000] hover:before:block dark:text-[#A3A3A3] dark:before:bg-[#404040] dark:hover:text-[#E5E5E5]',
                     )}
                   >
-                    {link.title}
+                    {getLabel(link.title, section.title)}
                   </Link>
                 </li>
               ))}

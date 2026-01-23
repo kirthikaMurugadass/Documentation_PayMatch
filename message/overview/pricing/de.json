@@ -1,0 +1,255 @@
+{
+  "title": "Preise",
+  "sectionLabel": "Übersicht",
+  "navigation": {
+    "Overview": "Übersicht",
+    "Getting Started": "Erste Schritte",
+    "What is PayMatch?": "Was ist PayMatch?",
+    "Pricing": "Preise"
+  },
+  "headings": {
+    "Plans overview": "Tarifübersicht",
+    "Free Plan": "Free-Tarif",
+    "Pro Plan": "Pro-Tarif",
+    "Enterprise Plan": "Enterprise-Tarif",
+    "Compare plans": "Tarife vergleichen",
+    "Frequently asked questions": "Häufig gestellte Fragen",
+    "Can I change plans later?": "Kann ich meinen Tarif später ändern?",
+    "What payment methods do you accept?": "Welche Zahlungsmethoden akzeptieren Sie?",
+    "Is there a contract or commitment?": "Gibt es eine Vertragsbindung?",
+    "Do you offer discounts for annual payments?": "Gibt es Rabatte bei jährlicher Zahlung?",
+    "What happens if I exceed my plan limits?": "Was passiert, wenn ich die Tarifgrenzen überschreite?",
+    "Getting started": "Erste Schritte",
+    "Need help choosing?": "Hilfe bei der Auswahl?",
+    "Next steps": "Nächste Schritte"
+  },
+  "onThisPage": "Auf dieser Seite",
+  "quickLinks": [],
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "PayMatch bietet flexible Preismodelle für Unternehmen jeder Grösse – von Freelancern bis hin zu Grossunternehmen."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Tarifübersicht"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Free-Tarif"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ideal für den Einstieg und kleine Unternehmen, die gerade erst mit der Rechnungsstellung beginnen."
+    },
+    {
+      "type": "paragraph",
+      "text": "**Enthaltene Funktionen:**"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Bis zu 5 Rechnungen pro Monat",
+        "QR-konforme Rechnungen",
+        "Einfache Ausgabenverfolgung",
+        "Zeiterfassung",
+        "Kundenverwaltung",
+        "E-Mail-Support"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "**Preis:** Dauerhaft kostenlos"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Pro-Tarif"
+    },
+    {
+      "type": "paragraph",
+      "text": "Perfekt für wachsende Unternehmen, die erweiterte Funktionen und höhere Grenzen benötigen."
+    },
+    {
+      "type": "paragraph",
+      "text": "**Enthaltene Funktionen:**"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Unbegrenzte Rechnungen",
+        "QR-konforme Rechnungen",
+        "Automatisierte Bankabstimmung (CAMT-Dateien)",
+        "Sprachbasierte Rechnungserstellung",
+        "Erweiterte Ausgabenverwaltung",
+        "Zeiterfassung & Projekte",
+        "Team-Zusammenarbeit (bis zu 3 Teammitglieder)",
+        "Berichte & Analysen",
+        "Individuelles Branding",
+        "Wiederkehrende Rechnungen",
+        "Gutschriften",
+        "Priorisierter E-Mail-Support"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "**Preis:** Ab CHF 6/Monat"
+    },
+    {
+      "type": "paragraph",
+      "text": "Zusätzliche Teammitglieder können für CHF 2/Monat pro Benutzer hinzugefügt werden."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Enterprise-Tarif"
+    },
+    {
+      "type": "paragraph",
+      "text": "Für grössere Organisationen, die massgeschneiderte Lösungen und dedizierten Support benötigen."
+    },
+    {
+      "type": "paragraph",
+      "text": "**Enthaltene Funktionen:**"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Alle Funktionen des Pro-Tarifs",
+        "Unbegrenzte Teammitglieder",
+        "Erweiterte Berichte & Analysen",
+        "API-Zugriff",
+        "Individuelle Integrationen",
+        "Dedizierter Account Manager",
+        "Telefon-Support",
+        "Individuelle Schulungen",
+        "SLA-Garantien"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "**Preis:** Individuelle Preise je nach Bedarf"
+    },
+    {
+      "type": "paragraph",
+      "text": "Kontaktieren Sie uns für ein persönliches Angebot."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Tarife vergleichen"
+    },
+    {
+      "type": "table",
+      "table": {
+        "headers": ["Funktion", "Free", "Pro", "Enterprise"],
+        "rows": [
+          ["Rechnungen pro Monat", "5", "Unbegrenzt", "Unbegrenzt"],
+          ["QR-Rechnungen", "✓", "✓", "✓"],
+          ["Bankabstimmung", "-", "✓", "✓"],
+          ["Sprachrechnungen", "-", "✓", "✓"],
+          ["Ausgabenverwaltung", "Einfach", "Erweitert", "Erweitert"],
+          ["Zeiterfassung", "✓", "✓", "✓"],
+          ["Teammitglieder", "1", "Bis zu 3", "Unbegrenzt"],
+          ["Berichte & Analysen", "-", "✓", "Erweitert"],
+          ["Individuelles Branding", "-", "✓", "✓"],
+          ["Wiederkehrende Rechnungen", "-", "✓", "✓"],
+          ["API-Zugriff", "-", "-", "✓"],
+          ["Support", "E-Mail", "Priorisierter E-Mail", "Telefon + Dediziert"]
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Häufig gestellte Fragen"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Kann ich meinen Tarif später ändern?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ja, Sie können Ihren Tarif jederzeit upgraden oder downgraden. Änderungen werden sofort wirksam, und wir rechnen anteilig ab."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Welche Zahlungsmethoden akzeptieren Sie?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Wir akzeptieren Kreditkarten, Debitkarten und Banküberweisungen. Alle Preise sind in Schweizer Franken (CHF)."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Gibt es eine Vertragsbindung?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Es gibt keine langfristigen Verträge. Sie können Ihr Abonnement jederzeit kündigen. Der Free-Tarif ist dauerhaft kostenlos und ohne Verpflichtung."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Gibt es Rabatte bei jährlicher Zahlung?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ja, Jahresabos erhalten 15 % Rabatt im Vergleich zur monatlichen Abrechnung. Kontaktieren Sie uns für Details."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Was passiert, wenn ich die Tarifgrenzen überschreite?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Wenn Sie im Free-Tarif mehr als 5 Rechnungen erstellen, werden Sie aufgefordert, auf den Pro-Tarif zu upgraden. Pro-Nutzer haben unbegrenzte Rechnungen."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Erste Schritte"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bereit, einen Tarif zu wählen?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[Kostenlos registrieren](https://staging.paymatch.app/en) – Starten Sie mit dem Free-Tarif, keine Kreditkarte erforderlich",
+        "Jederzeit upgraden – Wechseln Sie zu Pro, wenn Sie mehr Funktionen benötigen",
+        "Kontakt aufnehmen – Sprechen Sie mit uns über Enterprise-Preise und individuelle Lösungen"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Hilfe bei der Auswahl?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sie sind unsicher, welcher Tarif zu Ihnen passt? [Kontaktieren Sie unser Support-Team](/docs/support/contact), und wir helfen Ihnen, die beste Lösung für Ihr Unternehmen zu finden."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Nächste Schritte"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[Konto erstellen](/docs/getting-started/creating-account)",
+        "[Funktionen entdecken](/docs/features/qr-bill-invoices)",
+        "[Schnellstart-Anleitung lesen](/docs/quick-start)"
+      ]
+    }
+  ]
+}
+

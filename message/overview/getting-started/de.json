@@ -1,0 +1,205 @@
+{
+  "title": "Erste Schritte",
+  "sectionLabel": "Überblick",
+  "onThisPage": "Auf dieser Seite",
+  "headings": {
+    "Why PayMatch?": "Warum PayMatch?",
+    "Quick start": "Schnellstart",
+    "Step 1: Create your account": "Schritt 1: Erstellen Sie Ihr Konto",
+    "Step 2: Set up your profile": "Schritt 2: Richten Sie Ihr Profil ein",
+    "Step 3: Create your first invoice": "Schritt 3: Erstellen Sie Ihre erste Rechnung",
+    "Key features at a glance": "Wichtige Funktionen auf einen Blick",
+    "QR-Bill Invoices": "QR-Rechnungen",
+    "Bank Reconciliation": "Bankabstimmung",
+    "Voice Invoices": "Sprachbasierte Rechnungen",
+    "Expense Management": "Ausgabenverwaltung",
+    "Time Tracking": "Zeiterfassung",
+    "Getting help": "Hilfe erhalten",
+    "Next steps": "Nächste Schritte"
+  },
+  "quickLinks": [
+    {
+      "title": "Was ist PayMatch?",
+      "description": "Erfahren Sie mehr über die Funktionen von PayMatch und wie es Ihrem Unternehmen helfen kann.",
+      "href": "/docs/overview/what-is-paymatch",
+      "icon": "installation"
+    },
+    {
+      "title": "Schnellstart",
+      "description": "Erstellen Sie in wenigen Minuten Ihre erste QR-konforme Rechnung.",
+      "href": "/docs/quick-start",
+      "icon": "presets"
+    },
+    {
+      "title": "Preise",
+      "description": "Wählen Sie den passenden Tarif für Ihr Unternehmen.",
+      "href": "/docs/overview/pricing",
+      "icon": "plugins"
+    },
+    {
+      "title": "Funktionen",
+      "description": "Entdecken Sie alle PayMatch-Funktionen – von Rechnungen bis zur Ausgabenverwaltung.",
+      "href": "/docs/features/qr-bill-invoices",
+      "icon": "theming"
+    }
+  ],
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Willkommen bei PayMatch – der intelligenten Rechnungs- und Ausgabenverwaltungsplattform für Schweizer Unternehmen. Starten Sie in wenigen Minuten und optimieren Sie Ihre Finanzprozesse."
+    },
+    {
+      "type": "paragraph",
+      "text": "PayMatch ist eine umfassende Plattform für Rechnungsstellung und Finanzmanagement, die speziell für Schweizer Unternehmen entwickelt wurde. Egal ob Freelancer, Kleinunternehmen oder wachsendes Unternehmen – PayMatch hilft Ihnen, professionelle Rechnungen zu erstellen, Ausgaben zu verfolgen, Zeiten zu erfassen und Bankzahlungen abzugleichen – alles an einem Ort."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Warum PayMatch?",
+      "id": "why-paymatch"
+    },
+    {
+      "type": "paragraph",
+      "text": "PayMatch vereinfacht Ihre Finanzprozesse mit leistungsstarken Funktionen, die speziell für den Schweizer Markt entwickelt wurden:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**QR-konforme Rechnungen**: Erstellen Sie automatisch Rechnungen nach Schweizer QR-Rechnungsstandard",
+        "**Automatisierte Bankabstimmung**: Importieren Sie CAMT-Dateien Ihrer Bank und gleichen Sie Zahlungen automatisch ab",
+        "**Sprachbasierte Rechnungserstellung**: Erstellen Sie Rechnungen schnell per Sprachbefehl",
+        "**Ausgabenverwaltung**: Erfassen und kategorisieren Sie Geschäftsausgaben mühelos",
+        "**Zeiterfassung**: Erfassen Sie Projektzeiten und rechnen Sie Kunden korrekt ab",
+        "**Team-Zusammenarbeit**: Arbeiten Sie im Team zusammen und verwalten Sie Kundenbeziehungen effizient"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Schnellstart",
+      "id": "quick-start"
+    },
+    {
+      "type": "paragraph",
+      "text": "Starten Sie mit PayMatch in nur drei einfachen Schritten."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Schritt 1: Erstellen Sie Ihr Konto",
+      "id": "step-1-create-your-account"
+    },
+    {
+      "type": "paragraph",
+      "text": "Registrieren Sie sich kostenlos unter [staging.paymatch.app](https://staging.paymatch.app/en). Keine Kreditkarte erforderlich."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Schritt 2: Richten Sie Ihr Profil ein",
+      "id": "step-2-set-up-your-profile"
+    },
+    {
+      "type": "paragraph",
+      "text": "Fügen Sie Ihre Unternehmensdaten hinzu, einschließlich Firmenname, Adresse und Bankverbindung. Diese Informationen werden für Ihre Rechnungen verwendet."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Schritt 3: Erstellen Sie Ihre erste Rechnung",
+      "id": "step-3-create-your-first-invoice"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nutzen Sie den Rechnungserstellungsassistenten, um Ihre erste QR-konforme Rechnung zu erstellen. Sie können Rechnungen manuell, aus Vorlagen oder sogar per Sprachbefehl erstellen."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Wichtige Funktionen auf einen Blick",
+      "id": "key-features-at-a-glance"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "QR-Rechnungen",
+      "id": "qr-bill-invoices"
+    },
+    {
+      "type": "paragraph",
+      "text": "Erstellen Sie professionelle Rechnungen, die den Schweizer QR-Rechnungsstandard erfüllen. PayMatch generiert automatisch den QR-Code und alle erforderlichen Zahlungsinformationen."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Bankabstimmung",
+      "id": "bank-reconciliation"
+    },
+    {
+      "type": "paragraph",
+      "text": "Laden Sie CAMT-Dateien Ihrer Bank hoch, um eingehende Zahlungen automatisch mit Rechnungen abzugleichen. Sparen Sie Stunden manueller Arbeit."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Sprachbasierte Rechnungen",
+      "id": "voice-invoices"
+    },
+    {
+      "type": "paragraph",
+      "text": "Erstellen Sie Rechnungen unterwegs per Sprachbefehl – ideal für vielbeschäftigte Fachkräfte."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Ausgabenverwaltung",
+      "id": "expense-management"
+    },
+    {
+      "type": "paragraph",
+      "text": "Verfolgen Sie Geschäftsausgaben, laden Sie Belege hoch und kategorisieren Sie Ausgaben. Erstellen Sie Ausgabenberichte für Steuerzwecke."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Zeiterfassung",
+      "id": "time-tracking"
+    },
+    {
+      "type": "paragraph",
+      "text": "Erfassen Sie Projektzeiten und wandeln Sie gebuchte Stunden automatisch in abrechenbare Rechnungen um."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Hilfe erhalten",
+      "id": "getting-help"
+    },
+    {
+      "type": "paragraph",
+      "text": "Benötigen Sie Unterstützung? Wir helfen Ihnen gerne weiter:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Durchsuchen Sie unsere [FAQ](/docs/faq) für häufige Fragen",
+        "Lesen Sie unsere [Anleitungen](/docs/guides/creating-first-invoice) für Schritt-für-Schritt-Erklärungen",
+        "Kontaktieren Sie den [Support](/docs/support/contact) für persönliche Hilfe"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Nächste Schritte",
+      "id": "next-steps"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Lesen Sie [Was ist PayMatch?](/docs/overview/what-is-paymatch), um mehr über die Plattform zu erfahren",
+        "Folgen Sie der [Schnellstart-Anleitung](/docs/quick-start), um Ihre erste Rechnung zu erstellen",
+        "Entdecken Sie die [Preistarife](/docs/overview/pricing), um den passenden Plan für Ihr Unternehmen zu finden"
+      ]
+    }
+  ]
+}
