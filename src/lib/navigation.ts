@@ -1,41 +1,42 @@
 export const navigation = [
   {
-    title: 'Introduction',
+    title: 'Overview',
     links: [
       { title: 'Getting Started', href: '/' },
-      { title: 'Installation', href: '/docs/installation' },
+      { title: 'What is PayMatch?', href: '/docs/overview/what-is-paymatch' },
+      { title: 'Pricing', href: '/docs/overview/pricing' },
+    ],
+  },
+  {
+    title: 'Getting Started',
+    links: [
       { title: 'Quick Start', href: '/docs/quick-start' },
+      { title: 'Creating Your Account', href: '/docs/getting-started/creating-account' },
+      { title: 'Setting Up Your Profile', href: '/docs/getting-started/setting-up-profile' },
     ],
   },
   {
     title: 'Features',
     links: [
-      { title: 'Payments', href: '/docs/features/payments' },
-      { title: 'Invoices', href: '/docs/features/invoices' },
-      { title: 'Subscriptions', href: '/docs/features/subscriptions' },
-      { title: 'Wallet & Transfers', href: '/docs/features/wallet-transfers' },
-    ],
-  },
-  {
-    title: 'API Reference',
-    links: [
-      { title: 'Authentication', href: '/docs/api/authentication' },
-      { title: 'Endpoints', href: '/docs/api/endpoints' },
+      { title: 'QR-Bill Invoices', href: '/docs/features/qr-bill-invoices' },
+      { title: 'Bank Reconciliation', href: '/docs/features/bank-reconciliation' },
+      { title: 'Voice Invoice Creation', href: '/docs/features/voice-invoices' },
+      { title: 'Expense Management', href: '/docs/features/expense-management' },
+      { title: 'Time Tracking & Projects', href: '/docs/features/time-tracking' },
+      { title: 'Team Collaboration', href: '/docs/features/team-collaboration' },
+      { title: 'Reports & Analytics', href: '/docs/features/reports-analytics' },
+      { title: 'Custom Branding', href: '/docs/features/custom-branding' },
+      { title: 'Recurring Invoices', href: '/docs/features/recurring-invoices' },
     ],
   },
   {
     title: 'Guides',
     links: [
-      { title: 'Integrating PayMatch in Web', href: '/docs/guides/integrating-web' },
-      { title: 'Integrating PayMatch in Mobile Apps', href: '/docs/guides/integrating-mobile' },
-      { title: 'Handling Webhooks', href: '/docs/guides/handling-webhooks' },
-    ],
-  },
-  {
-    title: 'Tutorials',
-    links: [
-      { title: 'Create First Payment', href: '/docs/tutorials/create-first-payment' },
-      { title: 'Set Up Recurring Billing', href: '/docs/tutorials/recurring-billing' },
+      { title: 'Creating Your First Invoice', href: '/docs/guides/creating-first-invoice' },
+      { title: 'Setting Up Bank Reconciliation', href: '/docs/guides/setting-up-reconciliation' },
+      { title: 'Managing Expenses', href: '/docs/guides/managing-expenses' },
+      { title: 'Using Time Tracking', href: '/docs/guides/using-time-tracking' },
+      { title: 'Team Management', href: '/docs/guides/team-management' },
     ],
   },
   {

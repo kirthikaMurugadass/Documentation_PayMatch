@@ -1,7 +1,7 @@
 // Logo.tsx
 import Image from "next/image"
-import logoLight from "../assets/LOGO.png"
-import logoDark from "../assets/LOGO-03.png"
+import logoLight from "../public/LOGO.png"
+import logoDark from "../public/LOGO-03.png"
 
 export function Logo({ className }: { className?: string }) {
   return (

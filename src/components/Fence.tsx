@@ -8,12 +8,15 @@ export function Fence({
   language,
 }: {
   children: string
-  language: string
+  language?: string
 }) {
+  // Default to 'text' if language is not provided
+  const lang = language?.toLowerCase() || 'text'
+  
   return (
     <Highlight
       code={children.trimEnd()}
-      language={language}
+      language={lang}
       theme={{ plain: {}, styles: [] }}
     >
       {({ className, style, tokens, getTokenProps }) => (

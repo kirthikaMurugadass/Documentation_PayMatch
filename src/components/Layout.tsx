@@ -5,7 +5,7 @@ import Link from 'next/link'
 import Image from 'next/image'
 import { usePathname } from 'next/navigation'
 import clsx from 'clsx'
-import logoImage from '@/assets/LOGO-04.png'
+import logoImage from '@/public/LOGO-04.png'
 import { Hero } from '@/components/Hero'
 import { Logo, Logomark } from '@/components/Logo'
 import { MobileNavigation } from '@/components/MobileNavigation'
@@ -72,7 +72,8 @@ function Header() {
 
 export function Layout({ children }: { children: React.ReactNode }) {
   let pathname = usePathname()
-  let isHomePage = pathname === '/'
+  // Only show Hero on the exact home page, not on any documentation pages
+  let isHomePage = pathname === '/' || pathname === ''
 
   return (
     <div className="flex w-full flex-col">
@@ -80,7 +81,10 @@ export function Layout({ children }: { children: React.ReactNode }) {
 
       {isHomePage && <Hero />}
 
-      <div className="relative mx-auto flex w-full max-w-8xl flex-auto justify-center sm:px-2 lg:px-8 xl:px-12">
+      <div className={clsx(
+        'relative mx-auto flex w-full max-w-8xl flex-auto justify-center sm:px-2 lg:px-8 xl:px-12',
+        !isHomePage && 'pt-0'
+      )}>
         <div className="hidden lg:relative lg:block lg:flex-none">
           <div className="absolute inset-y-0 right-0 w-[50vw] bg-[#FFFFFF] dark:hidden" />
           <div className="absolute top-16 right-0 bottom-0 hidden h-12 w-px bg-[#404040] dark:block" />

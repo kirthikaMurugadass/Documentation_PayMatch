@@ -9,7 +9,8 @@ import redBlack from '@/images/red-black.png'
 
 export function Hero() {
   return (
-    <div className="relative overflow-hidden bg-black dark:-mt-19 dark:-mb-32 dark:pt-19 dark:pb-32">
+    //<div className="relative overflow-hidden bg-black dark:-mt-19 dark:-mb-32 dark:pt-19 dark:pb-32">
+    <div className="relative overflow-hidden bg-black">
 
       {/* RIGHT BACKGROUND IMAGE */}
       <Image
